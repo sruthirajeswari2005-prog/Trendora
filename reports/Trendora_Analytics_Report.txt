@@ -1,0 +1,50 @@
+
+TRENDORA
+Intelligent Pattern Discovery and Analytics Dashboard
+
+========================================
+1. BANKING PERFORMANCE
+========================================
+
+Total Revenue: 514,287,897.00
+
+Total Branch Records: 1000
+
+========================================
+2. CUSTOMER ANALYSIS
+========================================
+
+Total Customers: 10000
+
+Customer Distribution:
+
+Customer_Type
+Business      3186
+Employee      3182
+Individual    3132
+Unknown        500
+
+========================================
+3. TRANSACTION ANALYSIS
+========================================
+
+Total Transactions: 10000
+
+Total Investment: 255,502,484.00
+
+Investment Distribution:
+
+Investment_Type
+Fixed Deposit        84675748
+Mutual Fund          84823930
+Recurring Deposit    86002806
+
+========================================
+4. UNUSUAL PATTERN ANALYSIS
+========================================
+
+Unusual Transactions Detected: 500
+
+========================================
+END OF TRENDORA REPORT
+========================================
