@@ -74,3 +74,13 @@ B.Tech – Information Technology
 
 ## Project Type
 Final Year / Academic Project
+## Power BI Dashboard Screenshots
+
+### 1. Banking Overview
+![Banking Overview](screenshots/banking_overview.png)
+
+### 2. Customer Analytics
+![Customer Analytics](screenshots/customer_analytics.png)
+
+### 3. Transaction Analytics
+![Transaction Analytics](screenshots/transaction_analytics.png)
